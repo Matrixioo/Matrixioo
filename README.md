@@ -6,7 +6,7 @@
 - Mainly focused on back-end development
 - I enjoy building things out of curiosity and for the fun of the craft, not just for their practical scale
 
-## Currently working on
+## My projects
 
 - 🏹 [battleship-django](https://github.com/Matrixioo/battleship-django) — an online Battleship game built with Django, using Channels + Daphne for real-time game-state updates over WebSockets
 - 🏨 [camp](https://github.com/Matrixioo/camp) — a reservation management platform for hotel front-desk staff
